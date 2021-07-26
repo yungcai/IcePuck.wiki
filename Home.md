@@ -33,6 +33,7 @@ Users lose the game if allowed 3 points in their own net.
 
 ## Wireframes
 
+A main rink board where the game is played between two players.
 Sidebar with a scoreboard updating score and allowing the user to start a new game thus resetting the score.
 
 ## Technologies 

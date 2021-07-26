@@ -18,7 +18,7 @@ Friday- Finish styling and add effects
 
 ## Functionality
 
-Users can start or exit a game.
+Users can start or reset a game.
 
 Users can accumulate points by scoring goals in the opponent's net.
 
